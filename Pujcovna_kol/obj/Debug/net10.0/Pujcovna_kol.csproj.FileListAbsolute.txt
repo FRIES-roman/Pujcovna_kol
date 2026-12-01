@@ -1,0 +1,15 @@
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\bin\Debug\net10.0\Pujcovna_kol.exe
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\bin\Debug\net10.0\Pujcovna_kol.deps.json
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\bin\Debug\net10.0\Pujcovna_kol.runtimeconfig.json
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\bin\Debug\net10.0\Pujcovna_kol.dll
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\bin\Debug\net10.0\Pujcovna_kol.pdb
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\obj\Debug\net10.0\Pujcovna_kol.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\obj\Debug\net10.0\Pujcovna_kol.AssemblyInfoInputs.cache
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\obj\Debug\net10.0\Pujcovna_kol.AssemblyInfo.cs
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\obj\Debug\net10.0\Pujcovna_kol.csproj.CoreCompileInputs.cache
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\obj\Debug\net10.0\Pujcovna_kol.sourcelink.json
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\obj\Debug\net10.0\Pujcovna_kol.dll
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\obj\Debug\net10.0\refint\Pujcovna_kol.dll
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\obj\Debug\net10.0\Pujcovna_kol.pdb
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\obj\Debug\net10.0\Pujcovna_kol.genruntimeconfig.cache
+C:\Users\24302\Pictures\Pujcovna_kol\Pujcovna_kol\obj\Debug\net10.0\ref\Pujcovna_kol.dll
