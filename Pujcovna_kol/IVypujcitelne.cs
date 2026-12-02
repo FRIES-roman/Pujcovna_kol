@@ -1,1 +1,5 @@
-public interface IVypujcitelne;
+public interface IVypujcitelne
+{
+    bool Vypujcit();
+    bool Vratit();
+}

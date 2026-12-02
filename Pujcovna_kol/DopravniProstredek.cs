@@ -1,17 +1,19 @@
 public abstract class DopravniProstredek : IVypujcitelne, IOcenitelne
 {
-       protected DopravniProstredek(string nazev)
+    public string Nazev { get; private set; }
+    public bool JeVypujceny { get; private set; }
+
+    protected DopravniProstredek(string nazev)
     {
         Nazev = nazev;
-        JeVypujceny = false; 
+        JeVypujceny = false;
     }
 
-    
     public virtual bool Vypujcit()
     {
         if (JeVypujceny)
         {
-            return false; 
+            return false;
         }
 
         JeVypujceny = true;
@@ -22,13 +24,12 @@ public abstract class DopravniProstredek : IVypujcitelne, IOcenitelne
     {
         if (!JeVypujceny)
         {
-            return false; 
+            return false;
         }
 
         JeVypujceny = false;
         return true;
     }
 
-    
     public abstract decimal SpocitejCenu(int pocetHodin);
 }
